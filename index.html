@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ajedrez Code</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="brand">♞ Ajedrez<b>Code</b></div>
+    <div class="nav">
+      <button id="helpBtn">?</button>
+      <button id="prev">◀</button>
+      <span id="count"></span>
+      <button id="next">▶</button>
+    </div>
+  </header>
+  <div class="bar"><i id="bar"></i></div>
+
+  <section class="card" id="help" hidden></section>
+
+  <section class="card" id="lesson"></section>
+
+  <section id="boardWrap"><div class="board" id="board"></div></section>
+
+  <section class="card" id="work">
+    <div id="code"></div>
+    <div id="explain"></div>
+    <div id="palette"></div>
+    <div id="actions"></div>
+  </section>
+
+  <p id="msg"></p>
+
+  <!-- Orden importa: primero el contenido, después el motor -->
+  <script src="levels.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
